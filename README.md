@@ -51,7 +51,7 @@ atom-bot-test/
 1. **Clone the repository**
 
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/fakename137/atom-bot-test.git
    cd atom-bot-test
    ```
 
